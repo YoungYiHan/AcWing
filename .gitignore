@@ -1,0 +1,19 @@
+# Windows executables
+*.exe
+
+# common build outputs
+*.o
+*.obj
+*.a
+*.lib
+*.dll
+*.pdb
+*.ilk
+
+# IDE / system
+.vscode/
+.vs/
+*.user
+*.log
+Thumbs.db
+.DS_Store
